@@ -1,259 +1,458 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moses Noah - Data Analyst Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="navbar-container">
-            <div class="navbar-logo">
-                <a href="index.html">Moses Noah</a>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-menu" id="navMenu">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link active">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="portfolio.html" class="nav-link">Portfolio</a>
-                </li>
-                <li class="nav-item">
-                    <a href="resume.html" class="nav-link">Resume</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Selected analytics work, credentials, and training from Moses Noah — a Data &amp; BI Analyst building toward analytics engineering.">
+    <meta name="author" content="Moses Noah">
+    <meta property="og:title" content="Moses Noah | Data &amp; BI Analyst Portfolio">
+    <meta property="og:description" content="Selected analytics work, credentials, and training from Moses Noah — a Data &amp; BI Analyst building toward analytics engineering.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Moses Noah | Data &amp; BI Analyst Portfolio</title>
+    <link rel="icon" href="./public/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="portfolio-site">
+      <header class="site-header">
+        <div class="site-container site-header-inner">
+          <a class="site-wordmark" href="#home">Moses Noah<span>.</span></a>
+          <button class="site-menu-toggle site-button site-button-secondary" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+          <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Tech stack</a>
+            <a href="#projects">Projects</a>
+            <a href="#credentials">Credentials</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+          </nav>
         </div>
-    </nav>
+      </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">Hi, I'm Noah,<br><span class="gradient-text">I turn data into decisions.</span></h1>
-                <p class="hero-subtitle">I am a Data Analyst with a background in Computer Science, specializing in transforming complex datasets into clear, actionable business intelligence. From building robust data models to designing interactive dashboards in Power BI and Excel, my focus is on delivering insights that empower stakeholders to make informed, data-driven decisions.</p>
-                
+      <main>
+        <section class="site-hero" id="home" aria-labelledby="hero-title">
+          <div class="site-container hero-grid">
+            <div class="hero-copy">
+              <!-- <p class="eyebrow"><span class="eyebrow-mark"></span> Data, made useful.</p> -->
+              <h1 id="hero-title">Hi, I’m <em>Noah.</em></h1>
+              <p class="hero-role">Data &amp; BI Analyst <span>|</span> BI Developer <span>|</span> Analytics Engineer <small>(in progress)</small></p>
+              <p class="hero-description">I turn messy operational data into clearer decisions. Excel and Power BI are my strongest tools; I’m building depth in SQL and Python as I move toward analytics engineering.</p>
+              <div class="hero-meta">
+                <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg> Lagos, Nigeria</span>
+                <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg> Open to Data / BI roles, Internships and Freelance Projects</span>
+              </div>
+              <div class="hero-actions">
+                <a class="site-button site-button-primary" href="#projects">View projects <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M8 7h9v9"></path></svg></a>
+                <a class="site-button site-button-secondary" href="./public/assets/downloads/CV-Moses-Noah-Adewale.pdf" download>Download CV</a>
+              </div>
+              <div class="hero-socials">
+                <span>Connect</span>
+                <a href="https://github.com/moses-noah" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://linkedin.com/in/moses-noah" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="https://x.com/real_mno" target="_blank" rel="noreferrer">X <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
-            <div class="hero-image">
-                <img src="assets/images/headshot.png" alt="Moses Noah" class="headshot">
+            <figure class="hero-portrait">
+              <img src="./public/assets/images/headshot.png" alt="Moses Noah" fetchpriority="high">
+            </figure>
+          </div>
+          <div class="site-container hero-bottom-line">
+            <span>Computer Science · Data Analytics · Business Intelligence</span>
+            <a href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+          </div>
+        </section>
+
+        <section class="site-section about-section" id="about" aria-labelledby="about-title">
+          <div class="site-container about-grid">
+            <div class="section-heading about-heading">
+              <p class="eyebrow">About me; a professional approach</p>
+              <h2 id="about-title">Discipline in the model. <em>Clarity in the boardroom.</em></h2>
             </div>
-            <div class="hero-cta">
-                    <a href="portfolio.html" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-            </div>     
+            <div class="about-copy">
+              <p class="about-lead">Effective business intelligence requires more than visualization tools; it demands structural integrity, rigorous data validation, and an analytical framework built on first principles.</p>
+              <p>With formal training in data analytics and a degree in Computer Science, I build robust reporting systems that eliminate ambiguity. From data preparation and schema design to exploratory analysis and insight generation, my practice is built around precision, transparency, and scalable data workflows.</p>
+              <div class="practice-tags" aria-label="Practice areas">
+                <span>Data preparation &amp; validation</span><span>Dashboard &amp; Report development</span><span>Data analysis</span><span>Data storytelling</span>
+              </div>
+            </div>
+          </div>
+          <div class="site-container about-facts">
+            <div><span class="fact-index">01</span><strong>Grounded in</strong><span>Computer Science</span></div>
+            <div><span class="fact-index">02</span><strong>Specializes in</strong><span>Data &amp; BI Analysis</span></div>
+            <div><span class="fact-index">03</span><strong>Growing next</strong><span>Analytics Engineering</span></div>
+          </div>
+        </section>
+
+        <section class="site-section skills-section" id="skills" aria-labelledby="skills-title">
+          <div class="site-container">
+            <div class="section-heading section-heading-row">
+              <div><h2 id="skills-title">My skills and <em>tech stack.</em></h2></div>
+            </div>
+            <div class="skill-rows">
+              <article class="skill-row">
+                <div class="skill-row-lead"><h3>Data &amp; BI Analyst</h3><p>Prepare and Explore operational data, clean inconsistent records, and turn findings into useful recommendations.</p></div>
+                <div class="skill-row-tools"><span class="tools-label">Core tools &amp; practice</span><div class="tool-list"><span>Microsoft Excel</span><span>Microsoft Power BI</span><span>SQL</span><span>Python</span><span>Power Query</span><span>Data Cleaning & Transformation</span><span>Exploratory analysis</span><span>Data Visualization</span><span>Data Storytelling</span><span>Reporting</span></div></div>
+              </article>
+              <article class="skill-row">
+                <div class="skill-row-lead"><h3>BI Developer</h3><p>Shape clear data models, build interactive dashboards, and develop measures that make recurring reporting easier to use.</p></div>
+                <div class="skill-row-tools"><span class="tools-label">Core tools &amp; practice</span><div class="tool-list"><span>Microsoft Power BI Desktop &amp; Service</span><span>Power Query</span><span>DAX</span><span>ETL</span><span>Data modeling</span><span>Metrics engineering</span><span>Dashboard design</span><span>Performance review</span></div></div>
+              </article>
+              <article class="skill-row">
+                <div class="skill-row-lead"><h3>Other Tools</h3><p>Additional technologies and methodologies I'm familiar with.</p></div>
+                <div class="skill-row-tools"><div class="tool-list"><span>Git &amp; GitHub</span><span>Jupyter Notebook</span><span>Microsoft Office Suite</span><span>Google Workspace</span></div></div>
+              </article>
+            </div>
+            <div class="engineering-note"><span class="engineering-status">In progress</span><p><strong>Analytics engineering</strong> — building toward tested transformations, dependable data models, and clearer handoffs between raw data and reporting.</p></div>
+          </div>
+        </section>
+
+        <section class="site-section projects-section" id="projects" aria-labelledby="projects-title">
+          <div class="site-container">
+            <div class="section-heading section-heading-row">
+              <div><h2 id="projects-title">Featured <em>projects.</em></h2></div>
+            </div>
+            <div class="project-filter" role="group" aria-label="Filter projects">
+              <button type="button" class="site-button filter-button is-active" data-filter="all" aria-pressed="true">All work</button>
+              <button type="button" class="site-button filter-button site-button-secondary" data-filter="analysis" aria-pressed="false">Analysis</button>
+              <button type="button" class="site-button filter-button site-button-secondary" data-filter="bi" aria-pressed="false">BI</button>
+            </div>
+            <div class="projects-grid" id="projects-grid" aria-live="polite">
+              <article class="project-card" data-category="analysis bi" data-project-index="0">
+                <button class="project-visual-button" type="button" data-view-project="0" aria-label="View FINOVA dashboard images">
+                  <div class="project-visual project-image-preview">
+                    <img src="./public/assets/Projects/FINOVA-Risk-and-Financial-Impact-Analysis/CEO-Report.jpg" alt="FINOVA CEO Report dashboard" loading="lazy">
+                    <span class="project-image-label">FINOVA / CEO REPORT</span>
+                    <span class="project-image-expand">View report images <span aria-hidden="true">↗</span></span>
+                  </div>
+                </button>
+                <template class="project-gallery-images">
+                  <img src="./public/assets/Projects/FINOVA-Risk-and-Financial-Impact-Analysis/CEO-Report.jpg" alt="FINOVA CEO Report">
+                  <img src="./public/assets/Projects/FINOVA-Risk-and-Financial-Impact-Analysis/CRO-Report.jpg" alt="FINOVA CRO Report">
+                  <img src="./public/assets/Projects/FINOVA-Risk-and-Financial-Impact-Analysis/CFO-Report.jpg" alt="FINOVA CFO Report">
+                </template>
+                <div class="project-card-content">
+                  <div class="project-card-meta"><span>October 2026</span></div>
+                  <h3>FINOVA Financial Group | Risk &amp; Financial Impact Analysis</h3>
+                  <p class="project-summary">The Finova Financial Group Risk and Financial Impact Analysis is an end-to-end business intelligence and risk assessment project evaluating the operational and financial fallout of an August 2026 cybersecurity data breach. Utilizing a standardized Snowflake data model built in Power BI from 12,000 banking transactions, the project models customer capital exposure, revenue contraction, and fraud vulnerability across three stakeholder-specific executive dashboards.</p>
+                  <div class="project-tools"><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
+                  <button class="site-button site-button-secondary project-details-toggle" type="button" data-expand-project="0" aria-expanded="false">Read case study <span aria-hidden="true">+</span></button>
+                  <div class="project-details" data-project-details="0" hidden>
+                    <p><strong>Problem</strong>In August 2026, Finova suffered a security breach following a broader cyberattack targeting financial institutions, resulting in the unauthorized exposure of contact information (emails and phone numbers) for 398 customers. Although core banking engines remained uncompromised, the incident introduced severe risks regarding customer trust, operational security, and potential capital flight.<br> The executive leadership required a rigorous investigation into several core problems:</p>
+                    <ul class="project-question-list">
+                      <li><b>Capital & Liquidity Risk</b>: Quantifying the exact financial value tied to exposed customer accounts and assessing vulnerability across account types and statuses.</li>
+                      <li><b>Behavioral & Revenue Margin Squeeze</b>: Investigating shifts in customer transaction volume and revenue generation following the breach.</li>
+                      <li><b>Fraud Hotspots & Operational Inefficiency</b>: Identifying high-risk transaction channels, transaction types, and customer segments driving post-breach fraudulent activity while auditing the operational burden of false-positive alarms.</li>
+                      <li><b>Target Alignment</b>: Re-evaluating historical business performance against internal targets to determine whether underperformance stemmed from operational failure or misaligned projections.</li>
+                    </ul>
+                    <p><strong>Approach</strong>The project followed a structured, end-to-end methodology encompassing data preparation, dimensional modeling, and metric engineering:</p>
+                    <ul class="project-approach-list">
+                      <li><b>Data Preparation & Cleaning</b>: Applied strict data typing across all tables, removed pure duplicate records to prevent metric inflation, and handled missing transaction amounts by engineering a "Missing Transaction Value" measure based on historical distribution averages rather than fabricating records. Furthermore, isolated unresolved pending transactions, audited referential integrity across dimensions, and merged branch-region tables to optimize model performance.</li>
+                      <li><b>Dimensional Modeling</b>: Standardized the data into an 8-table relational model consisting of Fact_Transactions, Dim_Customer, Dim_Account, Dim_Branches, Dim_Channel, Dim_TransactionType, Calendar, and Targets. Filter directions were rigorously configured to maintain referential integrity without performance bottlenecks.</li>
+                      <li><b>DAX Measure Engineering</b>: Developed advanced calculated measures and dynamic labels to quantify critical risk and financial indicators, including Capital at Risk, Exposure-to-Fraud Conversion Rate, Fraud Hit Rate, Take Rate, and post-breach percentage shifts in volume and revenue.</li>
+                      <li><b>Executive Dashboard Architecture</b>: Designed a three-page interactive reporting suite in Power BI Desktop tailored to specific stakeholder lenses: a CEO Report focusing on overarching business impact and customer exposure; a CRO Report examining fraud rates, exposure conversion, and risk hotspots; and a CFO Report evaluating gross transaction values, fee revenue, and target variances.</li>
+                    </ul>
+                    <p><strong>Insights</strong>
+                    <ul class="project-insight-list">
+                      <li><b>Revenue vs. Volume Squeeze</b>: Post-breach monthly revenue contracted by -0.93% (down from a 2026 monthly average of ₦399.38K), while transaction volume increased by 3.74%. The mean transaction amount dropped sharply to approximately ₦20K in August 2026, signaling a loss of customer confidence and a shift toward smaller, cautious transactions.</li>
+                      <li><b>Capital Exposure</b>: A total of ₦649.27M in customer balances (representing 51.21% of total business value) was identified as exposed across 398 accounts. Current accounts hold the highest capital at risk (₦204M), followed by Premium (₦162M) and Business (₦156M) accounts.</li>
+                      <li><b>Segment &amp; Demographic Vulnerability</b>: The Retail segment accounts for the highest exposure (224 customers holding ₦350.8M), driving 57.3% of revenue and 57.6% of transactions. While youths represent the largest single age bracket of exposed users (93 customers), older, less tech-savvy demographics (Seniors and Middle-to-Late Middle-Aged adults) comprise nearly 60% (237 customers) of total exposures.</li>
+                      <li><b>Fraud Dynamics &amp; Operational Friction</b>: Historical fraud stood at 0.59% (71 transactions valued at ₦4.63M). Post-breach fraud cases tripled from a baseline of 3 to 9 monthly incidents. Suspicious transactions occurred at 2.71% with a false-positive rate of 78.2%, placing an excessive manual burden on fraud analysts.</li>
+                      <li><b>Channel Hotspots</b>: The Mobile App emerged as the primary risk hotspot, exhibiting the highest exposure and a peak Fraud Hit Rate of 29.1%. Outbound transfer categories (Bill Payments, Cash Withdrawals, and Card Payments) accounted for 80.3% of all fraud volume (₦3.45M).</li>
+                      <li><b>Geographic Performance</b>: The Southern cluster (South-East, South-South, and South-West) generates 59.45% of revenue and 59.49% of transactions, though Borno state in the North-East stands out as the single highest-performing state.</li>
+                    </ul>
+                    <p><strong>Recommendations</strong></p>
+                    <ul class="project-recommendations-list">
+                      <li><b>Execute a VIP Retention Protocol</b>: Mandate immediate, personalized outreach by account managers to all exposed Premium and Business account holders to secure ₦318M in high-yield capital and restore stakeholder confidence.</li>
+                      <li><b>Deploy Targeted Anti-Phishing Campaigns</b>: Launch plain-language SMS and email advisories specifically targeting older, vulnerable demographics to prevent secondary social engineering attacks exploiting leaked contact data.</li>
+                      <li><b>Stabilize Mass-Market Sentiment</b>: Implement an automated reassurance and transparency campaign across the mobile app and digital channels to protect the reputational and revenue engine anchored by the Retail segment.</li>
+                      <li><b>Recalibrate Fraud Detection Algorithms</b>: Adjust rule thresholds to reduce the 78.2% false-positive rate, freeing up analytical labor to focus on genuine post-breach anomalies.</li>
+                      <li><b>Secure Mobile App Outbound Channels</b>: Introduce stricter authentication and verification protocols for outbound transfers (bill payments and card transactions) on the Mobile App to choke off the primary conduit for fraudulent capital flight.</li>
+                      <li><b>Mandate Credential Resets</b>: Force immediate security credential resets for all 398 data-exposed customers, prioritizing Retail users, in order to sever links between leaked records and unauthorized account access.</li>
+                      <li><b>Revise Target Projections</b>: Adjust monthly revenue and transaction targets to align with stable historical baselines rather than unachievable projections.</li>
+                      <li><b>Leverage Regional Strengths</b>: Protect and expand market share within the Southern branch cluster while investigating the operational drivers behind Borno’s exceptional regional performance for cross-application across northern branches.</li>
+                    </ul>
+                    <a class="site-button site-button-primary" href="https://github.com/moses-noah/FINOVA-FINANCIAL-GROUP-Risk-and-Financial-Impact-Analysis" target="_blank" rel="noreferrer">Read Full Documentation ↗</a>
+                    <a class="site-button site-button-secondary" href="https://app.powerbi.com/view?r=eyJrIjoiNTE3NGJlOTUtNWYwZi00NGNmLTgzODItNWQyMWVjNzc2ZjZmIiwidCI6ImJmZDA1N2Q1LThjNjQtNDEyNi1iOGQ3LTFkOGUxMWI4NGU5YSJ9" target="_blank" rel="noreferrer">Interact With the Report ↗</a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card" data-category="bi analysis" data-project-index="1">
+                <button class="project-visual-button" type="button" data-view-project="1" aria-label="View Electronics-Hub dashboard images">
+                  <div class="project-visual project-image-preview">
+                    <img src="./public/assets/Projects/Electronics-Hub-End-of-Year-Report/Electronics-Hub-Executive-Overview.jpg" alt="Electronics-Hub Executive Overview Report" loading="lazy">
+                    <span class="project-image-label">Electronics-Hub / Executive Overview Report</span>
+                    <span class="project-image-expand">View report images <span aria-hidden="true">↗</span></span>
+                  </div>
+                </button>
+                <template class="project-gallery-images">
+                  <img src="./public/assets/Projects/Electronics-Hub-End-of-Year-Report/Electronics-Hub-Executive-Overview.jpg" alt="Executive Overview Report">
+                  <img src="./public/assets/Projects/Electronics-Hub-End-of-Year-Report/Electronics-Hub-Product-Performance.jpg" alt="Product Performance Report">
+                  <img src="./public/assets/Projects/Electronics-Hub-End-of-Year-Report/Electronics-Hub-Sales-Channel-Perfromance.jpg" alt="Sales Channel Perfromance Report">
+                  <img src="./public/assets/Projects/Electronics-Hub-End-of-Year-Report/Electronics-Hub-Store-and-Personnel-Performance.jpg" alt="Store and Personnel Performance Report">
+                </template>
+                <div class="project-card-content">
+                  <div class="project-card-meta"><span>August 2026</span></div>
+                  <h3>Electronics-Hub | 2025 End of Year Report</h3>
+                  <p class="project-summary">This project is a full-year business intelligence and operational performance analysis covering 23 physical retail locations and an online storefront across the United States. Analyzing 13,700 sales records via SQL, Power Query, and a Snowflake data model in Power BI, the project evaluates revenue performance, profitability, channel efficiency, delivery logistics, and personnel performance to guide strategic planning for 2026.</p>
+                  <div class="project-tools"><span>SQL</span><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
+                  <button class="site-button site-button-secondary project-details-toggle" type="button" data-expand-project="0" aria-expanded="false">Read case study <span aria-hidden="true">+</span></button>
+                  <div class="project-details" data-project-details="0" hidden>
+                    <p><strong>Problem</strong>As calendar year 2025 concluded, the executive leadership at Electronics-Hub needed a complete operational and financial review to inform their 2026 strategic roadmap. Specifically, management needed data-backed answers across several core business areas:</p>
+                    <ul class="project-question-list">
+                      <li><b>Financial & Target Performance</b>: Evaluating annual revenue, gross profit, and sales volume trends over time against monthly revenue targets.</li>
+                      <li><b>Channel & Store Distribution</b>: Comparing the revenue split between the online store and 23 brick-and-mortar locations across US regions.</li>
+                      <li><b>Product & Brand Profitability</b>: Identifying top-performing product categories and brands across laptops, phones, and accessories.</li>
+                      <li><b>Logistics & Purchasing Behavior</b>: Analyzing temporal customer buying habits alongside order-to-ship and delivery turnaround efficiency for online orders.</li>
+                      <li><b>Personnel Effectiveness</b>: Measuring manager and salesperson performance while testing whether staff tenure correlates with higher sales output.</li>
+                    </ul>
+                    <p><strong>Approach</strong>To answer these questions, the project followed a structured end-to-end analytics workflow:</p>
+                    <ul class="project-approach-list">
+                      <li><b>Database Generation & SQL Extraction</b>: Built a synthetic relational database in SQL Server using custom scripts to simulate realistic 2025 retail operations, incorporating transaction logs, product catalogs, store locations, personnel records, and monthly targets.</li>
+                      <li><b>Data Cleaning & Feature Engineering (Power Query)</b>: Validated record consistency, split timestamps into standardized date and hour features, replaced missing physical-store shipping dates with explicit nulls, and standardized brand naming. Engineered custom delivery metrics (Order-to-Ship Days, Ship-to-Delivery Days, and Total Delivery Days) to classify online orders into Standard and Delayed cohorts, and calculated staff tenure from hire dates.</li>
+                      <li><b>Dimensional Modeling</b>: Structured the dataset into a clean Snowflake schema linking FactSales to DimProduct, Calendar (with Monthly_Targets), and a hierarchical personnel-location chain (DimManager <-> DimStore -> DimSalesperson).</li>
+                      <li><b>DAX Engineering & Multi-Page Reporting</b>: Created dynamic DAX measures and contextual KPI labels for revenue, profit margin, unit economics, delivery averages, and peak hours. Designed a four-page interactive Power BI report suite covering Executive Overview, Product Performance, Sales Channel Performance, and Store and Personnel Performance.</li>
+                    </ul>
+                    <p><strong>Insights</strong>
+                    <ul class="project-insight-list">
+                      <li><b>Strong Top-Line & Margin Stability</b>: Total annual revenue reached $17.76M, surpassing annual targets by over $240K, with minimal month-to-month variance (+/- $290K) and a healthy 31.9% gross profit margin ($5.68M total profit). Customers averaged 2.5 units per transaction, indicating strong multi-item purchasing behavior.</li>
+                      <li><b>Category Profit Dynamics</b>: Laptops ($7.55M) and Phones ($6.84M) drove the bulk of revenue at 26.5% and 28.5% margins respectively, whereas Accessories generated the lowest revenue ($3.36M) but converted at a massive 51.4% profit margin ($1.73M profit). Sony audio accessories alone drove 63.1% of Accessories revenue and 60.7% of category profit.</li>
+                      <li><b>Online Dominance vs. Fulfillment Bottlenecks</b>: While physical stores combined for 65.5% of revenue ($11.64M), the single Online store generated 34.5% ($6.12M), outperforming the top physical store (Dallas, TX-03 at $646.2K) by over 8.4 times. However, 50.5% of online deliveries were delayed beyond 5 days, driven primarily by an average 4.3-day transit window from shipment to delivery.</li>
+                      <li><b>Temporal Buying Patterns</b>: Overall transactions peaked at 10:00 AM, with in-store traffic concentrated in the afternoon and online orders surging between midnight and morning.</li>
+                      <li><b>Regional & Personnel Findings</b>: The South led all physical regions at $3.71M (anchored by Texas at $1.85M), while the West lagged at $845.6K across just three California stores. Salesperson tenure (averaging 3.9 years) showed no significant correlation with sales output, whereas manager tenure (averaging 10.8 years) exhibited a moderate negative correlation with store performance.</li>
+                    </ul>
+                    <p><strong>Recommendations</strong></p>
+                    <ul class="project-recommendations-list">
+                      <li><b>Overhaul Online Fulfillment Logistics</b>: Partner with faster shipping couriers and tighten warehouse dispatch times to resolve the 50.5% online delivery delay rate.</li>
+                      <li><b>Introduce Tiered Bulk Discounts</b>: Capitalize on the 2.5-unit average basket size by investigating B2B or reseller buyer segments and deploying tiered volume discounts.</li>
+                      <li><b>Optimize Peak-Hour Staffing & Inventory</b>: Align physical store staffing around the 10:00 AM to noon rush and ensure digital infrastructure is supported during midnight-to-morning online peaks, while adjusting inventory toward year-round winners like MacBooks and Sony audio gear over underperforming lines like iPhones.</li>
+                      <li><b>Evaluate Western Expansion & Veteran Manager Training</b>: Conduct market discovery for potential store expansion in high-potential Western cities beyond California, and gather feedback to upskill veteran managers on current market dynamics.</li>
+                      <li><b>Audit In-Store POS Attribution</b>: Investigate and patch the point-of-sale logging issue that left 1,417 in-store transactions ($1.9M in revenue) unattributed to specific salespersons and physical stores.</li>
+                    </ul>
+                    <a class="site-button site-button-primary" href="https://github.com/moses-noah/Electronics-Hub-2025-End-of-Year-Report" target="_blank" rel="noreferrer">Read Full Documentation ↗</a>
+                    <a class="site-button site-button-secondary" href="https://app.powerbi.com/view?r=eyJrIjoiZTM2NTk4NjgtZGEzOC00NzUzLWI3MDUtOGEyODA4NGVhMzMxIiwidCI6ImJmZDA1N2Q1LThjNjQtNDEyNi1iOGQ3LTFkOGUxMWI4NGU5YSJ9&disablecdnExpiration=1796706502" target="_blank" rel="noreferrer">Interact With the Report ↗</a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card" data-category="analysis" data-project-index="2">
+                <button class="project-visual-button" type="button" data-view-project="2" aria-label="View Electronics-Hub dashboard images">
+                  <div class="project-visual project-image-preview">
+                    <img src="./public/assets/Projects/Dashboard-&-Report-Audit-DSN-AI-Bootcamp-2026/Audited-Report.jpg" alt="Audited Sales Report" loading="lazy">
+                    <span class="project-image-label">Audited Sales Report</span>
+                    <span class="project-image-expand">View report images <span aria-hidden="true">↗</span></span>
+                  </div>
+                </button>
+                <template class="project-gallery-images">
+                  <img src="./public/assets/Projects/Dashboard-&-Report-Audit-DSN-AI-Bootcamp-2026/Audited-Report.jpg" alt="Audited Sales Report">
+                </template>
+                <div class="project-card-content">
+                  <div class="project-card-meta"><span>September 2026</span></div>
+                  <h3>Dashboard & Report Audit | DSN AI Bootcamp 2026 Project Participation</h3>
+                  <p class="project-summary">This project is an independent data quality and analytical validation project, evaluating a retail transaction dataset of 432 records and an existing management report. Auditing the raw data and original dashboard exposed severe data-quality flaws and misleading conclusions. The project resulted in a cleaned dataset, a rebuilt report, and reliable business findings.</p>
+                  <div class="project-tools"><span>Excel</span><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
+                  <button class="site-button site-button-secondary project-details-toggle" type="button" data-expand-project="0" aria-expanded="false">Read case study <span aria-hidden="true">+</span></button>
+                  <div class="project-details" data-project-details="0" hidden>
+                    <p><strong>Problem</strong>Management had already received an initial dashboard and summary conclusions based on the retail dataset, but the underlying figures contained serious integrity and reporting errors. Acting as the data analyst brought in to review the work, the goal was to determine what could and could not be trusted, correct flawed financial and customer classifications, test management's claims against the data, and produce a dependable report and set of decisions.</p>
+                    <p><strong>Approach</strong>The audit and rebuild focused on resolving structural, mathematical, and classification defects in the dataset before re-evaluating performance:</p>
+                    <ul class="project-approach-list">
+                      <li>Recalculated revenue at the row level from raw transactional variables rather than relying on the flawed hardcoded column, and accounted for returned sales via the return flag to establish true net revenue and net profit.</li>
+                      <li>Identified 31 missing unit cost records concentrated largely in Abuja and restored accurate product costs by cross-referencing identical products and reverse-calculating against transaction math.</li>
+                      <li>Rebuilt customer classification so only a customer's earliest purchase on record was tagged as new while subsequent purchases were tagged as returning, and excluded the ambiguous salesperson name dimension where identical names appeared across different channels, states, and dates.</li>
+                      <li>Standardized inconsistent text casing and trailing spaces in product categories and state names (such as Lagos) so aggregations were no longer fragmented, then built a corrected dashboard to compare against the original report.</li>
+                    </ul>
+                    <p><strong>Audit</strong>
+                    <ul class="project-insight-list">
+                      <li><b>Market profitability & Lagos vs. Abuja</b>: Abuja was not the most profitable market but the least profitable (10.9% of total profit, 1.5M Naira), weighed down by an 18.5% return rate and artificially inflated earlier by missing unit costs, whereas Lagos was the top market (30.2% of net revenue, 12.9M Naira; 32.6% of net profit, 4.4M Naira) with a 5.5% return rate.</li>
+                      <li><b>Product category & month performance</b>: Electronics was the strongest category (25.8M Naira revenue, 60.4% share; 7.8M Naira profit, 58.5% share), while August was actually the weakest month rather than the strongest (35 transactions, 68 net units, 2.2M Naira net revenue, and 712.4K Naira net profit).</li>
+                      <li><b>Discounts & channel return rates</b>: Higher discounting hurt rather than helped profitability, 72.7% of transactions were discounted, averaging fewer units per transaction than non-discounted sales (2.7 vs. 2.9), yielding lower average profit per transaction (29.1K vs. 49.5K Naira), and losing 3.3M Naira (19.9% of expected profit), while Online had a relatively high return rate (10.9%, second to WhatsApp at 11.5% and above In-Store at 6.3%).</li>
+                      <li><b>Dashboard reliability & core business driver</b>: Neither the reported revenue field nor the original dashboard could be trusted as-is, as accounting for returns shifted revenue from 47.5M to 42.7M Naira and profit from 16.6M to 13.4M Naira; returning customers were the primary performance driver, generating 85.2% of net revenue (36.3M Naira) and 85.0% of net profit (11.4M Naira) across 81.7% of transactions.</li>
+                    </ul>
+                    <p><strong>Recommendations</strong></p>
+                    <ul class="project-recommendations-list">
+                      <li><b>Restructure discounts</b>: Management should restructure discounts into a loyalty- and value-tiered model instead of ad-hoc discounting.</li>
+                      <li><b>Increase brand visibility</b>: Boost brand visibility to attract more new customers (who accounted for 18.3% of transactions) and convert them into repeat buyers.</li>
+                      <li><b>Investigate and address elevated return rates</b>: Investigate elevated return rates in Abuja, among newer customers, and across online and WhatsApp channels.</li>
+                    </ul>
+                    <a class="site-button site-button-primary" href="https://github.com/moses-noah/Dashboard-Report-Audit-DSN-AI-Bootcamp-2026-Project-Participation" target="_blank" rel="noreferrer">Read Full Documentation ↗</a>
+                    <a class="site-button site-button-secondary" href="https://app.powerbi.com/view?r=eyJrIjoiY2RiYzFkN2QtYzY0Yy00YjQxLThkYjMtODI2MWRjYTVhYjdiIiwidCI6ImJmZDA1N2Q1LThjNjQtNDEyNi1iOGQ3LTFkOGUxMWI4NGU5YSJ9&disablecdnExpiration=1796767235" target="_blank" rel="noreferrer">Interact With the Report ↗</a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card" data-category="analysis bi" data-project-index="3">
+                <button class="project-visual-button" type="button" data-view-project="3" aria-label="Expand the Sales &amp; Profitability Leakage Analysis data snapshot">
+                  <div class="project-visual project-image-preview">
+                    <img src="./public/assets/Projects/Sales-and-Profitability-Analysis/Performance-Overview.jpg" alt="Performance Overview" loading="lazy">
+                    <span class="project-image-label">Performance Overview</span>
+                    <span class="project-image-expand">View report images <span aria-hidden="true">↗</span></span>
+                  </div>
+                </button>
+                <template class="project-gallery-images">
+                  <img src="./public/assets/Projects/Sales-and-Profitability-Analysis/Performance-Overview.jpg" alt="Performance Overview">
+                  <img src="./public/assets/Projects/Sales-and-Profitability-Analysis/Business-Profitability.jpg" alt="Business Profitability">
+                </template>
+                <div class="project-card-content">
+                  <div class="project-card-meta"><span>June 2026</span></div>
+                  <h3>Sales and Profitability Analysis</h3>
+                  <p class="project-summary">This project is a commercial performance and margin-leakage investigation across four product categories, four physical regions, and two sales channels using 1,000 transaction records from a Kaggle retail dataset. Built in Power BI Desktop and published to Power BI Service, the project models 2023 revenue, costs, discounting behavior, and profitability to identify why the business generated weaker-than-expected profits.</p>
+                  <div class="project-tools"><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
+                  <button class="site-button site-button-secondary project-details-toggle" type="button" data-expand-project="0" aria-expanded="false">Read case study <span aria-hidden="true">+</span></button>
+                  <div class="project-details" data-project-details="0" hidden>
+                    <p><strong>Problem</strong>Management observed that the commercial business (selling Clothing, Furniture, Electronics, and Food across regional retail stores and an online storefront) was underperforming expectations and generating even lower profits. Leadership needed a thorough analysis of 2023 sales performance and profitability to pinpoint where revenue and profit were leaking across products, regions, channels, customer segments, and payment methods.</p>
+                    <p><strong>Approach</strong>The workflow moved from raw data cleanup and schema design in Power Query and Power BI Desktop to interactive reporting in Power BI Service:</p>
+                    <ul class="project-approach-list">
+                      <li>Recalculated sales amounts for logical consistency with unit prices, quantities sold, and discounts, while filtering transaction dates prior to 2024.</li>
+                      <li>Normalized region and product fields into separate dimension tables alongside a custom M-query Calendar table, forming a Star Schema with Region_Dim, Product_Dim, and Calendar filtering Fact_Table.</li>
+                      <li>Standardized column data types (currency, percentage, dates), incorporated Cash on Delivery into payment methods for cash-settled online orders, and engineered Expected Profit and Profitability Status (Net Profit vs. Net Loss) columns.</li>
+                      <li>Built DAX measures (including revenue, expected/lost revenue, actual/expected profit and margin, discount percentage, sales volume, and total transactions) and dynamic KPI/margin labels across two report pages: Performance Overview and Business Profitability.</li>
+                    </ul>
+                    <p><strong>Insights</strong>
+                    <ul class="project-insight-list">
+                      <li><b>Net Loss Driven by Discounting</b>: Across 997 transactions and 25.28K units sold in 2023, the business generated $59.64M in actual revenue against $63.80M in total cost, resulting in a net loss of ($4.16M) and a -6.98% actual margin compared to an expected 10.84% margin. Discounts applied to 98.4% of transactions (up to 30%, averaging 15.13%) caused $10.63M in lost revenue, with 61.47% of discounted transactions ending in a net loss ($9.20M lost revenue).</li>
+                      <li><b>Seasonality, Categories & Regions</b>: Revenue peaked in January ($6.37M across 100 transactions and 2.4K units) and hit its low in September ($3.84M), with H1 ($30.84M) outpacing H2 ($28.80M). Clothing led category revenue ($16.4M) ahead of Furniture ($15.4M), Electronics ($15.1M), and Food ($12.8M), while North ($15.6M), East ($15.2M), and West ($15.0M) performed closely and the South trailed slightly ($13.9M).</li>
+                      <li><b>Channels, Customers & Payments</b>: Online sales ($29.38M, 49.3%) nearly matched the combined regional retail stores ($30.26M, 50.7%). Returning customers drove 52.2% of revenue ($31.14M) with a 15.62% discount rate versus 47.8% ($28.50M) and 14.67% for New customers (494 transactions, 49.5%), while Bank Transfer (35.0%) and Credit Card (33.4%) led payment methods ahead of Cash (16.1%) and Cash on Delivery (15.5%).</li>
+                    </ul>
+                    <p><strong>Recommendations</strong></p>
+                    <ul class="project-recommendations-list">
+                      <li><b>Redesign the Discount Strategy</b>: Replace broad, unstructured discounting (which currently drains $10.63M in revenue) with a profit-bounded, tier-based discount structure tied to customer tiers.</li>
+                      <li><b>Strengthen Customer Retention</b>: Pair strong new-customer acquisition (49.5% of transactions) with a structured loyalty tier program offering perks and controlled incentives to drive repeat business.</li>
+                      <li><b>Boost Visibility in the South</b>: Increase promotional efforts in the Southern region to lift performance closer to the North, East, and West baselines.</li>
+                    </ul>
+                    <a class="site-button site-button-primary" href="https://github.com/moses-noah/Sales-and-Profitability-Analysis" target="_blank" rel="noreferrer">Read Full Documentation ↗</a>
+                    <a class="site-button site-button-secondary" href="https://app.powerbi.com/view?r=eyJrIjoiOWUxYzBkMjctMmJlMS00NzRjLWE4YWYtOWQ2ZTI5NTZiYWZlIiwidCI6ImJmZDA1N2Q1LThjNjQtNDEyNi1iOGQ3LTFkOGUxMWI4NGU5YSJ9" target="_blank" rel="noreferrer">Interact With the Report ↗</a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card" data-category="analysis" data-project-index="4">
+                <button class="project-visual-button" type="button" data-view-project="4" aria-label="Expand the Sales &amp; Profitability Leakage Analysis data snapshot">
+                  <div class="project-visual project-image-preview">
+                    <img src="./public/assets/Projects/Air-Crashes-Analysis/Overview-Dashboard.PNG" alt="Overview Dashboard" loading="lazy">
+                    <span class="project-image-label">Overview Dashboard</span>
+                    <span class="project-image-expand">View report images <span aria-hidden="true">↗</span></span>
+                  </div>
+                </button>
+                <template class="project-gallery-images">
+                  <img src="./public/assets/Projects/Air-Crashes-Analysis/Overview-Dashboard.PNG" alt="Overview Dashboard">
+                  <img src="./public/assets/Projects/Air-Crashes-Analysis/Location-Dashboard.PNG" alt="Location Dashboard">
+                </template>
+                <div class="project-card-content">
+                  <div class="project-card-meta"><span>March 2026</span></div>
+                  <h3>Air Crashes Analysis</h3>
+                  <p class="project-summary">This project is a historical aviation safety investigation covering global air crash incidents from 1908 to 2024 as a HIIT certification capstone project. Using Excel and data analysis techniques on a Kaggle historical crash dataset, the project examines long-term crash trends, fatalities, survival rates, regional and country hotspots, operators, aircraft manufacturers and models, and civilian versus military flight domains to surface actionable safety insights.</p>
+                  <div class="project-tools"><span>Excel</span></div>
+                  <button class="site-button site-button-secondary project-details-toggle" type="button" data-expand-project="0" aria-expanded="false">Read case study <span aria-hidden="true">+</span></button>
+                  <div class="project-details" data-project-details="0" hidden>
+                    <p><strong>Problem</strong>With over a century of global aviation records spanning 1908 to 2024, raw crash logs required structured cleaning and analytical interrogation to turn historical incident data into meaningful safety findings. The analysis set out to answer core questions around how crash frequency, total fatalities (air fatalities and ground casualties), survival rates, and seasonal quarter patterns evolved over time, as well as where incidents concentrated across regions, countries, operators, aircraft manufacturers, aircraft models, and civilian versus military flights.</p>
+                    <p><strong>Approach</strong>The project standardized and enriched the historical dataset in Excel before answering ten research questions through trend, distribution, and comparative analysis:</p>
+                    <ul class="project-approach-list">
+                      <li>Standardized country names across the Country column, resolved ambiguous or unknown country entries using crash location context, created a Continent column from Country values, and added a Domain column separating Civilian and Military flights.</li>
+                      <li>Standardized Aircraft Manufacturer names using the first word of Aircraft entries, trimmed unwanted artifacts in Aircraft Model, and reversed word ordering in Operator names for clearer representation.</li>
+                      <li>Renamed columns for clarity, applied appropriate data types, combined Year, Quarter, and Month into a Date column, calculated Total Fatalities from air fatalities and ground casualties, and computed Survival Rate as a percentage from souls aboard and air fatalities.</li>
+                    </ul>
+                    <p><strong>Insights</strong>
+                    <ul class="project-insight-list">
+                      <li><b>Long-Term Crash & Fatality Trends</b>: Annual crashes rose steadily to nearly 90 per year in the 1940s during WWII before declining to under 50 per year since the 2010s, while total yearly fatalities climbed into the thousands after 1944 (with a sharp 2001 spike of nearly 4,000 fatalities driven by the September 11 attacks) before falling below 1,000 per year in 2015.</li>
+                      <li><b>Survival Rate & Seasonality</b>: Overall survival rates showed a slight downward drift from above 80% to just under 80% as larger modern aircraft carry more passengers per rare crash, while crash counts peaked in Q4 (1,363) followed by Q3 (1,327), Q1 (1,250), and Q2 (1,073).</li>
+                      <li><b>Regions, Countries & Operators</b>: North America recorded the most crashes (1,600) ahead of Europe (1,148) and Asia (735), with the United States leading countries (1,350, roughly 27% of crashes) ahead of Russia (288), Brazil (164), Canada (144), and Colombia (141); excluding Unknowns (232), Aeroflot led operators (188), roughly double the US Air Force (94), though crash counts remain a small fraction of millions of flights.</li>
+                      <li><b>Manufacturers, Models & Domains</b>: Boeing recorded the highest total fatalities (24,102) among longtime commercial manufacturers, older models such as De-Havilland Canada DHC (152) and McDonnell Douglas DC (101) logged high crash totals amid early aviation conditions and riskier environments, and Military flights had a higher survival rate (93%) than Civilian flights (79%) due to factors like smaller crew/passenger counts and ejection seats despite extreme outliers.</li>
+                    </ul>
+                    <p><strong>Recommendations</strong></p>
+                    <ul class="project-recommendations-list">
+                      <li><b>Fuselage Cocoon Airbags (Project REBIRTH)</b>: Support external nose, belly, and tail airbags triggered by AI descent detection to absorb crash impact energy around the cabin.</li>
+                      <li><b>Morphing Wing Technology</b>: Advance real-time shape-changing (camber and twist) wing prototypes flight-tested by NASA and Airbus.</li>
+                      <li><b>Autonomous Emergency Landing Systems</b>: Scale AI-assisted emergency landing systems (already certified on smaller jets like the Cirrus Vision Jet) to larger commercial aircraft if pilots become incapacitated.</li>
+                      <li><b>EASA Part-AI Certification Standards</b>: Adopt EASA's certification roadmap to establish clear trustworthiness standards for AI assistance during emergencies.</li>
+                      <li><b>Space Traffic Management (STM) Integration</b>: Integrate space traffic into standard Air Traffic Control as commercial launches increase to prevent high-altitude collisions with launch debris.</li>
+                    </ul>
+                    <a class="site-button site-button-primary" href="https://github.com/moses-noah/Airplane-Crash-Analysis-Excel-" target="_blank" rel="noreferrer">Read Full Documentation ↗</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="site-section credentials-section" id="credentials" aria-labelledby="credentials-title">
+          <div class="site-container credentials-grid">
+            <div class="section-heading credentials-heading"><h2 id="credentials-title">Credentials &amp; <em>certifications.</em></h2></div>
+            <div class="credential-timeline">
+              <div class="credential-year"><h3>2026</h3><div class="credential-list">
+                <article class="credential-entry"><span class="credential-node" aria-hidden="true"></span><button class="credential-thumb-button" type="button" data-certificate="./public/assets/certs/Ollyweb-Digital-Literacy-certificate.png" aria-label="View Digital Literacy certificate"><img class="credential-thumb" src="./public/assets/certs/Ollyweb-Digital-Literacy-certificate.png" alt="" loading="lazy"></button><div class="credential-content"><span class="credential-date">November 2026</span><h4>Digital Literacy</h4><p>Ollyweb Technologies</p><span class="credential-id">Credential ID: 1234567</span></div></article>
+                <article class="credential-entry"><span class="credential-node" aria-hidden="true"></span><button class="credential-thumb-button" type="button" data-certificate="./public/assets/certs/PL-300-Certificate-Moses-Noah.png" aria-label="View Power BI Data Analyst Associate"><img class="credential-thumb" src="./public/assets/certs/PL-300-Certificate-Moses-Noah.png" alt="" loading="lazy"></button><div class="credential-content"><span class="credential-date">August 2026</span><h4>Power BI Data Analyst Associate</h4><p>Microsoft</p><span class="credential-id">Credential ID: 5B07F02F8BDE09DD</span>  <a class="site-button-tetiary" href="https://learn.microsoft.com/api/credentials/share/en-gb/mosesnoah-4141/5B07F02F8BDE09DD?sharingId=DB18A849E076C4D9" target="_blank" rel="noreferrer">Verify Certificate ↗</a></div></article>
+                <article class="credential-entry"><span class="credential-node" aria-hidden="true"></span><button class="credential-thumb-button" type="button" data-certificate="./public/assets/certs/HiiT-DA-cert.png" aria-label="View Certified Data Analyst"><img class="credential-thumb" src="./public/assets/certs/HiiT-DA-cert.png" alt="" loading="lazy"></button><div class="credential-content"><span class="credential-date">June 2026</span><h4>Certified Data Analyst</h4><p>HIIT Plc</p><span class="credential-id">Credential ID: HTI/HIC/26/13233</span></div></article>
+                <article class="credential-entry"><span class="credential-node" aria-hidden="true"></span><button class="credential-thumb-button" type="button" data-certificate="./public/assets/certs/Wida-Moses-Noah-Adewale.png" aria-label="View Data Analysis Mentorship certificate"><img class="credential-thumb" src="./public/assets/certs/Wida-Moses-Noah-Adewale.png" alt="" loading="lazy"></button><div class="credential-content"><span class="credential-date">January 2026</span><h4>Data Analysis Mentorship</h4><p>Learnwith WiDa</p><span class="credential-id">Credential ID: 3665105</span></div></article>
+              </div></div>
+              <div class="credential-year"><h3>2025</h3><div class="credential-list">
+                <article class="credential-entry"><span class="credential-node" aria-hidden="true"></span><button class="credential-thumb-button" type="button" data-certificate="./public/assets/certs/DSN-Cert-of-Completion.png" aria-label="View Data Visualization and Storytelling"><img class="credential-thumb" src="./public/assets/certs/DSN-Cert-of-Completion.png" alt="" loading="lazy"></button><div class="credential-content"><span class="credential-date">July 2025</span><h4>Data Visualization and Storytelling</h4><p>DSN</p><span class="credential-id">Credential ID: DSNAI0013079</span></div></article>
+              </div></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="site-section experience-section" id="experience" aria-labelledby="experience-title">
+          <div class="site-container">
+            <div class="section-heading section-heading-row"><div><h2 id="experience-title">Professional <em>experience.</em></h2></div></div>
+            <article class="experience-entry">
+              <div class="experience-heading"><div><span class="experience-label">Data Analytics Virtual Intern</span><h3>Learnwith WiDa <span>/ Team Wicart</span></h3></div><span class="experience-date">December 2025 — January 2026</span></div>
+              <ul><li>Prepared, manipulated, and analyzed data using advanced Excel functions and PivotTables.</li><li>Analyzed real and simulated datasets to surface business insights.</li><li>Collaborated on synthetic electronics-store sales analysis and customer-retention recommendations.</li><li>Produced formal analysis documentation and maintained a public deliverable archive.</li></ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="site-section education-section" id="education" aria-labelledby="education-title">
+          <div class="site-container">
+            <div class="section-heading section-heading-row"><div><h2 id="education-title">Education &amp; <em>training.</em></h2></div></div>
+            <div class="education-list">
+              <article class="education-entry"><div class="education-date">2026</div><div><h3>B.Sc. in Computer Science</h3><p class="education-institution">Ekiti State University (EKSU)</p><p>Second Class, Upper Division · CGPA 4.24 / 5.00 · Convocation April 10, 2026</p><p class="education-detail">Coursework included statistics, calculus, programming, databases, algorithms, e-Commerce, operations research and project management.</p><p class="education-detail"><strong>Capstone:</strong> Design and Development of a Web-Based Change Detection Dashboard for Land Use Monitoring.  <a class="site-button-tetiary-2" href="https://github.com/moses-noah/Final-Year-Project-lulc-dashboard-" target="_blank" rel="noreferrer">Read Full Documentation ↗</a></p></div></article>
+              <article class="education-entry"><div class="education-date">2024–2026</div><div><h3>Data Analytics Trainee (SIWES)</h3><p class="education-institution">HIIT Plc · Ikeja, Lagos</p><p>October–December 2024; continued training in January 2026.</p><p class="education-detail">Hands-on work across Power BI, Excel, SQL, and Python, including data preparation, schema modeling, DAX measures, exploratory analysis, and data visualization.</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="site-section contact-section" id="contact" aria-labelledby="contact-title">
+          <div class="site-container">
+            <div class="section-heading contact-heading"><h2 id="contact-title">Let’s <em>connect.</em></h2><p class="section-intro">If you would like to discuss a data analytics opportunity, project or collaboration, feel free to reach out.</p></div>
+            <div class="contact-grid">
+              <div class="contact-direct">
+                <div class="contact-actions">
+                  <a class="site-button site-button-primary" href="tel:+2348073731514">Call me <span aria-hidden="true">↗</span></a>
+                  <button class="site-button site-button-secondary" type="button" id="copy-email">Copy email</button>
+                  <a class="site-button site-button-secondary" href="./public/assets/downloads/CV-Moses-Noah-Adewale.pdf" download>Download CV</a>
+                </div>
+                <p class="form-notice" id="copy-status" role="status" aria-live="polite"></p>
+                <dl class="contact-details">
+                  <div><dt>Email</dt><dd><a href="mailto:mosesn540@gmail.com">mosesn540@gmail.com</a></dd></div>
+                  <div><dt>Phone</dt><dd><a href="tel:+2348073731514">+234 807 373 1514</a></dd></div>
+                  <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/moses-noah" target="_blank" rel="noreferrer">linkedin.com/in/moses-noah <span aria-hidden="true">↗</span></a></dd></div>
+                  <div><dt>GitHub</dt><dd><a href="https://github.com/moses-noah" target="_blank" rel="noreferrer">github.com/moses-noah <span aria-hidden="true">↗</span></a></dd></div>
+                  <div><dt>Portfolio</dt><dd>moses-noah.github.io</dd></div>
+                </dl>
+              </div>
+              <form class="contact-form" id="contact-form">
+                <p class="form-kicker">Send an enquiry</p>
+                <label for="contact-name">Your name</label><input class="site-input" id="contact-name" name="name" autocomplete="name" required placeholder="Name">
+                <label for="contact-email">Your email</label><input class="site-input" id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+                <label for="contact-message">Message</label><textarea class="site-input site-textarea" id="contact-message" name="message" required rows="4" placeholder="What would you like to discuss?"></textarea>
+                <button class="site-button site-button-primary form-submit" type="submit">Send by email <span aria-hidden="true">↗</span></button>
+                <p class="form-note">This opens your email app with the message ready to send.</p>
+                <p class="form-notice" id="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-container footer-inner"><a class="site-wordmark" href="#home">Moses Noah<span>.</span></a><p>Data-driven insights, one project at a time.</p><span>© 2026 Moses Noah</span></div>
+      </footer>
+
+      <div class="viewer-backdrop" id="viewer" hidden>
+        <div class="viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="viewer-title">
+          <button class="site-button site-button-secondary viewer-close" type="button" aria-label="Close viewer" id="viewer-close">×</button>
+          <div id="viewer-content"></div>
         </div>
-    </section>
-
-    <!-- Featured Projects Section -->
-    <section class="featured-projects">
-        <div class="section-container">
-            <h2 class="section-title">Featured Projects</h2>
-
-            <div class="projects-list">
-                <!-- Project Card 1 - Aviation -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/Overview_Dashboard.PNG" alt="Global Aviation Safety Analysis">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Global Aviation Safety Analysis (1908–2024)</h3>
-                        <p class="project-hook">A century of flight data transformed into interactive safety insights.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge">
-                                <i class="fas fa-file-excel"></i> Excel
-                            </span>
-                            <span class="tech-badge">
-                                <i class="fas fa-filter"></i> Power Query
-                            </span>
-                            <span class="tech-badge">
-                                <i class="fas fa-function"></i> DAX
-                            </span>
-                        </div>
-                        <a href="projects/project-aviation.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Project Card 2 - Spotify -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/spotify-powerbi-canvas.png" alt="Spotify Wrapped 2025 Analysis">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Spotify Wrapped 2025 Analysis</h3>
-                        <p class="project-hook">Moving beyond the standard "Wrapped" to uncover the granular details of my year in audio.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge">
-                                <i class="fas fa-file-excel"></i> Excel
-                            </span>
-                            <span class="tech-badge">
-                                <i class="fas fa-chart-bar"></i> Power BI
-                            </span>
-                        </div>
-                        <a href="projects/project-spotify.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Project Card 3 - Adidas -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/adidas-dashboard.png" alt="Adidas US Sales Performance">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Adidas US Sales Performance (2020-2021)</h3>
-                        <p class="project-hook">Evaluating explosive growth, regional dominance, and the efficiency of online sales channels.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge">
-                                <i class="fas fa-chart-bar"></i> Power BI
-                            </span>
-                            <span class="tech-badge">
-                                <i class="fas fa-file-excel"></i> Excel
-                            </span>
-                        </div>
-                        <a href="projects/project-adidas.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Project Card 4 - LULC -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/lulc-dashboard-1.PNG" alt="Web-Based Change Detection Dashboard">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Web-Based Change Detection Dashboard</h3>
-                        <p class="project-hook">A cloud-powered geospatial application detecting land use dynamics using Sentinel-2 imagery and K-Means clustering.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge">
-                                <i class="fab fa-python"></i> Python
-                            </span>
-                            <span class="tech-badge">
-                                <i class="fas fa-satellite"></i> Google Earth Engine
-                            </span>
-                            <span class="tech-badge">
-                                <i class="fas fa-globe"></i> Streamlit
-                            </span>
-                        </div>
-                        <a href="projects/project-lulc.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="view-all-projects">
-                <a href="portfolio.html" class="btn btn-primary">View All Projects</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Tools & Skills Section -->
-    <section class="tools-skills">
-        <div class="section-container">
-            <h2 class="section-title">Tools & Skills</h2>
-            <p class="section-subtitle">Technologies I Master</p>
-
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <h3>Power BI</h3>
-                    <p>Advanced dashboards & data visualization</p>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <h3>Python</h3>
-                    <p>Data analysis, automation & scripting</p>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>SQL</h3>
-                    <p>Complex queries & database optimization</p>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-file-excel"></i>
-                    </div>
-                    <h3>Excel</h3>
-                    <p>Advanced formulas & pivot tables</p>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fab fa-git-alt"></i>
-                    </div>
-                    <h3>Git</h3>
-                    <p>Version control & collaboration</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Resume Teaser Section -->
-    <section class="resume-teaser">
-        <div class="section-container">
-            <div class="resume-content">
-                <h2>Let's Work Together</h2>
-                <p>Ready to see my full experience and qualifications? View my complete resume or download the PDF.</p>
-                <div class="resume-actions">
-                    <a href="resume.html" class="btn btn-primary">
-                        <i class=""></i> View Full Resume
-                    </a>
-                    <a href="assets/downloads/Moses-Noah-Adewale-Resume.pdf" download class="btn btn-secondary">
-                        <i class="fas fa-download"></i> Download Resume (.pdf)
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer" id="contact">
-        <div class="footer-container">
-            <div class="footer-content">
-                <h3>Moses Noah</h3>
-                <p>Data-driven insights, one project at a time.</p>
-            </div>
-            <div class="footer-social">
-                <a href="https://github.com/moses-noah" target="_blank" rel="noopener noreferrer" class="social-link">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <a href="https://linkedin.com/in/moses-noah" target="_blank" rel="noopener noreferrer" class="social-link">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="https://x.com/real_mno" target="_blank" rel="noopener noreferrer" class="social-link">
-                    <i class="fab fa-twitter"></i> twitter
-                </a>
-                <a href="mailto:mosesn540@gmail.com" class="social-link">
-                    <i class="fas fa-envelope"></i> Email
-                </a>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Moses Noah. All rights reserved.</p>
-                <p>Built with <span class="heart">❤️</span> & Coffee.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
+      </div>
+    </div>
+  </body>
 </html>
